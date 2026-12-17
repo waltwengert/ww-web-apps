@@ -14,7 +14,7 @@
         "test:coverage": "echo 'No coverage tests for @ww-web-apps/ui yet'"
     },
     "devDependencies": {
-        "@types/react": "^19.3.3",
+        "@types/react": "^19.3.4",
         "@types/react-dom": "^19.3.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
