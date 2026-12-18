@@ -44,7 +44,7 @@
         "test:e2e:headed": "playwright test --headed"
     },
     "devDependencies": {
-        "@babel/core": "^8.1.7",
+        "@babel/core": "^8.1.8",
         "@eslint/js": "^10.0.1",
         "@playwright/test": "^1.66.0",
         "@typescript-eslint/eslint-plugin": "^8.76.0",
