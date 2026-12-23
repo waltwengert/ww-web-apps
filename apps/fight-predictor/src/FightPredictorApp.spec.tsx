@@ -98,7 +98,11 @@ describe('FightPredictorApp', () => {
         );
     };
 
-    beforeAll(() => server.listen({ onUnhandledRequest: 'error' }));
+    const waitForFighters = async (): Promise<void> => {
+        await screen.findAllByRole('option', { name: 'Ilia Topuria' });
+    };
+
+    beforeAll(() => server.listen({ onUnhandledFrame: 'error' }));
 
     afterEach(() => server.resetHandlers());
 
@@ -160,6 +164,7 @@ describe('FightPredictorApp', () => {
 
         render(<FightPredictorApp />);
 
+        await waitForFighters();
         const fighterSelect = await screen.findByLabelText(/select fighter/i);
         fireEvent.change(fighterSelect, { target: { value: '2' } });
 
@@ -223,6 +228,7 @@ describe('FightPredictorApp', () => {
 
         render(<FightPredictorApp />);
 
+        await waitForFighters();
         const redFighterSelect = await screen.findByLabelText(/red fighter/i);
         const blueFighterSelect = screen.getByLabelText(/blue fighter/i);
         const checkboxes = screen.getAllByRole('checkbox');
@@ -264,6 +270,7 @@ describe('FightPredictorApp', () => {
 
         render(<FightPredictorApp />);
 
+        await waitForFighters();
         const redFighterSelect = await screen.findByLabelText(/red fighter/i);
         const blueFighterSelect = screen.getByLabelText(/blue fighter/i);
 
@@ -289,6 +296,7 @@ describe('FightPredictorApp', () => {
 
         render(<FightPredictorApp />);
 
+        await waitForFighters();
         const redFighterSelect = await screen.findByLabelText(/red fighter/i);
         const blueFighterSelect = screen.getByLabelText(/blue fighter/i);
 
