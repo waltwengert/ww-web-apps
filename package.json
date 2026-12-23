@@ -55,8 +55,8 @@
         "eslint-plugin-simple-import-sort": "^14.0.0",
         "globals": "^17.15.0",
         "husky": "^9.1.7",
-        "knip": "^6.56.2",
-        "lint-staged": "^17.7.0",
+        "knip": "^6.57.0",
+        "lint-staged": "^17.7.1",
         "prettier": "3.10.3",
         "react-is": "^19.3.1",
         "typescript": "^6.0.3"
