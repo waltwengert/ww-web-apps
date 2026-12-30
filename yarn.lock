@@ -516,10 +516,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/roboto-slab@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/roboto-slab@npm:5.3.1"
-  checksum: 10c0/affe0835356038d4ec21b3bfb2715f064d708b4e1428de268f0c21513fd989c79f0391900fb0ac15114e93ace79a67541028c4d81bee9115b5dc8cbadd532cba
+"@fontsource/roboto-slab@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/roboto-slab@npm:6.0.1"
+  checksum: 10c0/abf62c1ff8da76f20c1c99402456bea7510602643ae798e23a1550c7ab1370a40efa5a75733b43ab7a05ff366ac789fa92abd11be9357bf5f8e896d04f3a442e
   languageName: node
   linkType: hard
 
@@ -1887,7 +1887,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ww-web-apps/portfolio@workspace:apps/portfolio"
   dependencies:
-    "@fontsource/roboto-slab": "npm:^5.3.1"
+    "@fontsource/roboto-slab": "npm:^6.0.1"
     "@fortawesome/fontawesome-svg-core": "npm:^7.3.1"
     "@fortawesome/free-brands-svg-icons": "npm:^7.3.1"
     "@fortawesome/free-solid-svg-icons": "npm:^7.3.1"
