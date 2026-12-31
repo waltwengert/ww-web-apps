@@ -509,10 +509,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/grandstander@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/grandstander@npm:5.3.1"
-  checksum: 10c0/38b919d08ce4c8ffb12996c108c0359f61c0d4fabec003f711efe8926284efb0801eb14c489db1ce5691e27008e0a34fe27fce4013918e063364ee5413ae6150
+"@fontsource/grandstander@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "@fontsource/grandstander@npm:6.0.1"
+  checksum: 10c0/f0355f8db2a76e1de0380234969bbf4b11a19433113efad6da5d29c17e6300fba5f09e4199de552b6f1bcc33762f4d700d5293b3e28f7163c9e8fe2fe0777507
   languageName: node
   linkType: hard
 
@@ -1917,7 +1917,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ww-web-apps/secret-santa@workspace:apps/secret-santa"
   dependencies:
-    "@fontsource/grandstander": "npm:^5.3.1"
+    "@fontsource/grandstander": "npm:^6.0.1"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^8.0.0"
     "@testing-library/react": "npm:^16.3.3"
